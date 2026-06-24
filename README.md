@@ -33,8 +33,7 @@ MNIST_Dataset_Builder/
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
-cd mnist-dataset-builder
+git clone https://github.com/hemadswin/MNIST_Dataset_Builder.git
 ```
 
 ### Create Virtual Environment
@@ -98,4 +97,5 @@ Example:
 
 ## Author
 
-Built as part of an end-to-end Handwritten Digit Recognition ecosystem.
+N Hema Sathya Kumari  
+Aspiring Data Scientist
